@@ -131,7 +131,7 @@ with sb.expander("5 · Numerics", expanded=False):
 # =============================================================================
 st.title("Ather 450X battery: how hot does it get?")
 st.caption("2-D finite element model of the real 21700-cell pack (14S12P, 168 cells) · "
-           "RV College of Engineering, Mechanical Engineering · Experiential Learning Phase II")
+           "RV College of Engineering, Mechanical Engineering · Experiential Learning Phase III")
 SCEN = {"City · 40 km/h": ("ride", 40), "Highway · 60 km/h": ("ride", 60), "Fast · 75 km/h": ("ride", 75),
         "Aggressive riding": ("spirited", 60), "Home charging · 15 A": ("charge", None),
         "Custom (sidebar)": ("custom", None)}

@@ -1,6 +1,6 @@
 # Ather 450X battery pack: 2-D FEA thermal analysis
 
-**RV College of Engineering · Department of Mechanical Engineering · Experiential Learning Phase II · ACY 2026-27**
+**RV College of Engineering · Department of Mechanical Engineering · Experiential Learning Phase III · ACY 2026-27**
 
 Raghav Mahawar (1RV23ME086) · Panyam Chetan Sai Anirv (1RV23ME079) · Vishal Kumar Singh (1RV23ME122) · Mahesh Kembhavi (1RV23ME065)
 Guide: Dr. Shanmukha Nagaraj (Professor & Head, ME) · Co-Guides: Dr. Anjaneya G, Dr. Kirthan L J
